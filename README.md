@@ -1,6 +1,5 @@
 # Dashboard de bodega
-
-Dashboard web de una bodega con **productos reales** del mercado chileno y **movimientos de stock que se generan solos cada día**.
+🔗 **[Ver demo en vivo](https://david-salvatierra.github.io/dashboard-bodega-tiemporeal/)**Dashboard web de una bodega con **productos reales** del mercado chileno y **movimientos de stock que se generan solos cada día**.
 
 ## Problema
 El inventario no tiene visibilidad: nadie sabe de un vistazo qué zonas están llenas ni qué productos están por quebrarse.
@@ -15,9 +14,6 @@ Un recorrido por secciones que se revelan al hacer scroll (y se ocultan al subir
 6. **Despachos:** unidades por día y productos más despachados.
 
 Cada sección trae dos notas: **por qué se mide así** y **cómo mejorarlo**. Los filtros de marca, zona y período (7 o 30 días) quedan fijos arriba y actualizan todo.
-
-![Resumen](captura.png)
-![Alertas](captura-alertas.png)
 
 ## De dónde salen los datos
 | Dato | Origen |
