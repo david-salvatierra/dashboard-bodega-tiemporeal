@@ -1,0 +1,43 @@
+{
+  "bodega": "Bodega Central",
+  "ancho": 600,
+  "alto": 400,
+  "zonas": [
+    {
+      "id": "A",
+      "nombre": "Abarrotes",
+      "x": 20,
+      "y": 20,
+      "w": 270,
+      "h": 170,
+      "capacidad": 14
+    },
+    {
+      "id": "B",
+      "nombre": "Bebidas",
+      "x": 310,
+      "y": 20,
+      "w": 270,
+      "h": 170,
+      "capacidad": 11
+    },
+    {
+      "id": "C",
+      "nombre": "Refrigerados",
+      "x": 20,
+      "y": 210,
+      "w": 270,
+      "h": 170,
+      "capacidad": 7
+    },
+    {
+      "id": "D",
+      "nombre": "Despacho",
+      "x": 310,
+      "y": 210,
+      "w": 270,
+      "h": 170,
+      "capacidad": 20
+    }
+  ]
+}

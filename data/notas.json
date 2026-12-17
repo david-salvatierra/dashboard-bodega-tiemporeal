@@ -1,0 +1,22 @@
+{
+  "ocupacion": {
+    "porque": "Mide pallets usados sobre posiciones disponibles por zona. Es lo primero que mira un jefe de bodega para saber dónde cabe la próxima recepción.",
+    "mejorar": "Pasar de pallets a m³ o posiciones reales de rack, y fijar una meta por zona (por ejemplo 75–85%) en vez de un único umbral."
+  },
+  "sku": {
+    "porque": "La cobertura (stock ÷ demanda diaria) dice cuántos días aguanta cada producto sin reponer. Los de arriba son los más urgentes.",
+    "mejorar": "Clasificar los SKU en ABC por rotación para priorizar los que más se mueven."
+  },
+  "alertas": {
+    "porque": "Quiebre es stock bajo el mínimo (riesgo de no despachar); exceso es stock sobre el máximo (capital y espacio inmovilizados). Contarlas día a día muestra si la reposición mejora o empeora.",
+    "mejorar": "Calcular el mínimo con stock de seguridad (demanda × tiempo de reposición + variabilidad) y cruzar excesos con fechas de vencimiento."
+  },
+  "tendencia": {
+    "porque": "El stock total por categoría muestra el ritmo de la bodega: caídas fuertes son ventas o quiebres; saltos son recepciones.",
+    "mejorar": "Agregar la demanda proyectada como referencia para anticipar quiebres antes de que pasen."
+  },
+  "movimientos": {
+    "porque": "Las salidas por día muestran el volumen despachado y qué productos mueven la bodega. La data se alimenta sola cada día.",
+    "mejorar": "Separar por turno y medir pedidos despachados a tiempo y completos (OTIF)."
+  }
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard de bodega</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="marca-sitio">
+      <h1 id="titulo">Bodega Central</h1>
+      <span id="actualizado"></span>
+    </div>
+    <div class="filtros">
+      <div id="filtro-marcas" class="chips" aria-label="Filtrar por marca"></div>
+      <select id="filtro-zona" aria-label="Filtrar por zona"><option value="">Todas las zonas</option></select>
+      <div id="filtro-periodo" class="segmentos" aria-label="Período">
+        <button data-dias="7">7 días</button><button data-dias="30" class="activo">30 días</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="puntos" id="puntos"></nav>
+
+  <main>
+    <section class="seccion" id="resumen" data-nombre="Resumen">
+      <div class="contenido centrado">
+        <p class="eyebrow">Resumen del día</p>
+        <h2>¿Cómo está la bodega hoy?</h2>
+        <p class="bajada">Cinco números para entender el estado. Haz clic en uno para ir a su detalle, o baja para recorrerlos.</p>
+        <div id="kpis" class="kpis"></div>
+        <a href="#s-ocupacion" class="bajar">Bajar ↓</a>
+      </div>
+    </section>
+
+    <section class="seccion" id="s-ocupacion" data-nombre="Ocupación" data-nota="ocupacion">
+      <div class="contenido grilla g-ocupacion">
+        <article class="tarjeta texto"></article>
+        <article class="tarjeta"><h3>Ocupación por zona</h3><div class="lienzo"><canvas id="g-ocupacion"></canvas></div></article>
+        <article class="tarjeta"><h3>Plano</h3><svg id="plano" role="img" aria-label="Plano de la bodega"></svg></article>
+      </div>
+    </section>
+
+    <section class="seccion" id="s-cobertura" data-nombre="Cobertura" data-nota="sku">
+      <div class="contenido grilla g-dos">
+        <article class="tarjeta texto"></article>
+        <article class="tarjeta"><h3>Días de cobertura por producto</h3><div class="lienzo alto"><canvas id="g-cobertura"></canvas></div></article>
+      </div>
+    </section>
+
+    <section class="seccion" id="s-alertas" data-nombre="Alertas" data-nota="alertas">
+      <div class="contenido grilla g-alertas">
+        <article class="tarjeta texto"></article>
+        <article class="tarjeta"><h3>Histórico de alertas por día</h3><div class="lienzo"><canvas id="g-alertas"></canvas></div></article>
+        <article class="tarjeta ancha"><h3>Alertas de hoy</h3><div id="tabla-alertas"></div></article>
+      </div>
+    </section>
+
+    <section class="seccion" id="s-tendencia" data-nombre="Tendencia" data-nota="tendencia">
+      <div class="contenido grilla g-dos">
+        <article class="tarjeta texto"></article>
+        <article class="tarjeta"><h3>Stock por categoría (unidades)</h3><div class="lienzo"><canvas id="g-tendencia"></canvas></div></article>
+      </div>
+    </section>
+
+    <section class="seccion" id="s-despachos" data-nombre="Despachos" data-nota="movimientos">
+      <div class="contenido grilla g-despachos">
+        <article class="tarjeta texto"></article>
+        <article class="tarjeta"><h3>Unidades despachadas por día</h3><div class="lienzo"><canvas id="g-salidas"></canvas></div></article>
+        <article class="tarjeta"><h3>Productos más despachados en el período</h3><div class="lienzo"><canvas id="g-top"></canvas></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="fuente"></footer>
+
+  <script src="lib/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

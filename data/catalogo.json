@@ -1,0 +1,22 @@
+{
+  "fuente": "Open Food Facts (https://world.openfoodfacts.org), licencia ODbL",
+  "obtenido": "2026-12-17",
+  "productos": [
+    { "codigo": "7802575004437", "nombre": "Spaghetti N°5", "marca": "Carozzi", "categoria": "pastas", "zona": "A" },
+    { "codigo": "7802575002235", "nombre": "Espirales N°49", "marca": "Carozzi", "categoria": "pastas", "zona": "A" },
+    { "codigo": "7802575015662", "nombre": "Lasagna Precocida", "marca": "Carozzi", "categoria": "pastas", "zona": "A" },
+    { "codigo": "7802575006035", "nombre": "Fideo Pasta Corbatas N°80", "marca": "Carozzi", "categoria": "pastas", "zona": "A" },
+    { "codigo": "7804608221811", "nombre": "Spaguetti sémola", "marca": "Selección", "categoria": "pastas", "zona": "A" },
+    { "codigo": "7802500003023", "nombre": "Fideo Pasta Corbatas N°88 Bolsa", "marca": "Lucchetti", "categoria": "pastas", "zona": "A" },
+    { "codigo": "7801610001196", "nombre": "Coca-Cola", "marca": "Coca-Cola", "categoria": "sodas", "zona": "B" },
+    { "codigo": "7801610350355", "nombre": "Coca-Cola Zero Azúcar", "marca": "Coca-Cola", "categoria": "sodas", "zona": "B" },
+    { "codigo": "7801620006891", "nombre": "Bebida Zero Botella", "marca": "Pepsi", "categoria": "sodas", "zona": "B" },
+    { "codigo": "7801620330132", "nombre": "Crush Orange", "marca": "Crush", "categoria": "sodas", "zona": "B" },
+    { "codigo": "7801610305287", "nombre": "Bebida Sin Azúcar Botella", "marca": "Coca-Cola", "categoria": "sodas", "zona": "B" },
+    { "codigo": "7802920000930", "nombre": "Mi Yoghurt Batido Sabor Frutilla", "marca": "Colun", "categoria": "yogurts", "zona": "C" },
+    { "codigo": "7802900001407", "nombre": "Yoghurt Protein Sabor Frutilla Pote", "marca": "Soprole", "categoria": "yogurts", "zona": "C" },
+    { "codigo": "7802930005352", "nombre": "Yogurt Griego Protein Natural", "marca": "Quillayes", "categoria": "yogurts", "zona": "C" },
+    { "codigo": "7802900004521", "nombre": "Yoghurt Natural", "marca": "Soprole", "categoria": "yogurts", "zona": "C" },
+    { "codigo": "7613036467339", "nombre": "Yogurt griego", "marca": "Nestlé", "categoria": "yogurts", "zona": "C" }
+  ]
+}

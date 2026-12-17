@@ -1,0 +1,26 @@
+name: Simular día de bodega
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # todos los días, 11:00 UTC (08:00 en Chile en verano)
+  workflow_dispatch:        # botón para correrlo a mano
+
+permissions:
+  contents: write
+
+jobs:
+  simular:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/simular_dia.py
+      - name: Guardar datos nuevos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Datos del $(date -u +%F)"
+          git push
