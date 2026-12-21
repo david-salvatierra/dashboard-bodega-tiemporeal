@@ -1,17 +1,17 @@
 codigo,producto,marca,zona,stock,min,max,demanda,unid_pallet,pendiente
-7802575004437,Spaghetti N°5,Carozzi,A,1039,728,2184,182,960,0
-7802575002235,Espirales N°49,Carozzi,A,564,364,1092,91,960,0
-7802575015662,Lasagna Precocida,Carozzi,A,1915,776,2328,194,960,0
-7802575006035,Fideo Pasta Corbatas N°80,Carozzi,A,337,568,1704,142,960,1709
-7804608221811,Spaguetti sémola,Selección,A,966,336,1008,84,960,0
-7802500003023,Fideo Pasta Corbatas N°88 Bolsa,Lucchetti,A,1015,368,1104,92,960,0
-7801610001196,Coca-Cola,Coca-Cola,B,767,339,1130,113,504,0
-7801610350355,Coca-Cola Zero Azúcar,Coca-Cola,B,543,201,670,67,504,0
-7801620006891,Bebida Zero Botella,Pepsi,B,649,306,1020,102,504,0
-7801620330132,Crush Orange,Crush,B,964,354,1180,118,504,0
-7801610305287,Bebida Sin Azúcar Botella,Coca-Cola,B,510,315,1050,105,504,0
-7802920000930,Mi Yoghurt Batido Sabor Frutilla,Colun,C,678,444,1110,222,720,0
-7802900001407,Yoghurt Protein Sabor Frutilla Pote,Soprole,C,449,334,835,167,720,0
-7802930005352,Yogurt Griego Protein Natural,Quillayes,C,205,230,575,115,720,0
-7802900004521,Yoghurt Natural,Soprole,C,125,246,615,123,720,0
-7613036467339,Yogurt griego,Nestlé,C,25,228,570,114,720,449
+7802575004437,Spaghetti N°5,Carozzi,A,702,728,2184,182,960,1821
+7802575002235,Espirales N°49,Carozzi,A,437,364,1092,91,960,0
+7802575015662,Lasagna Precocida,Carozzi,A,1745,776,2328,194,960,0
+7802575006035,Fideo Pasta Corbatas N°80,Carozzi,A,1958,568,1704,142,960,0
+7804608221811,Spaguetti sémola,Selección,A,854,336,1008,84,960,0
+7802500003023,Fideo Pasta Corbatas N°88 Bolsa,Lucchetti,A,909,368,1104,92,960,0
+7801610001196,Coca-Cola,Coca-Cola,B,690,339,1130,113,504,0
+7801610350355,Coca-Cola Zero Azúcar,Coca-Cola,B,462,201,670,67,504,0
+7801620006891,Bebida Zero Botella,Pepsi,B,543,306,1020,102,504,0
+7801620330132,Crush Orange,Crush,B,824,354,1180,118,504,0
+7801610305287,Bebida Sin Azúcar Botella,Coca-Cola,B,473,315,1050,105,504,0
+7802920000930,Mi Yoghurt Batido Sabor Frutilla,Colun,C,497,444,1110,222,720,0
+7802900001407,Yoghurt Protein Sabor Frutilla Pote,Soprole,C,286,334,835,167,720,0
+7802930005352,Yogurt Griego Protein Natural,Quillayes,C,99,230,575,115,720,550
+7802900004521,Yoghurt Natural,Soprole,C,0,246,615,123,720,640
+7613036467339,Yogurt griego,Nestlé,C,300,228,570,114,720,0
